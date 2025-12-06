@@ -67,8 +67,8 @@
 <nav class="navbar">
     {{-- image and name --}}
     <div class="image-name-part">
-        <img src="{{ $profileImage }}" alt="Samius Sazin" class="navbar-profile-image">
-        <a href="/" class="name">Samius Sazin</a>
+        <img src="{{ $profileImage }}" alt="Prottoy" class="navbar-profile-image">
+        <a href="/" class="name">Prottoy</a>
     </div>
 
     {{-- navigation buttons --}}

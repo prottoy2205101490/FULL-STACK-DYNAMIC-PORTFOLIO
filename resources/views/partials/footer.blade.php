@@ -70,22 +70,22 @@
 
 <footer class="footer">
     {{-- image and name --}}
-    <div class="image-name-social-part">
-        <img src="{{ $profileImage }}" class="footer-profile-image" alt="Samius Sazin">
-        <a href="/" class="name">Samius Sazin</a>
+    <div class="image-name-social-part">Prottoy
+        <img src="{{ $profileImage }}" class="footer-profile-image" alt="Prottoy">
+        <a href="/" class="name">Prottoy</a>
         <ul class="social-icons">
             <li>
-                <a href="https://github.com/Samius-Sazin">
+                <a href="https://github.com/Prottoy2205101490">
                     <i class="fa-brands fa-github"></i>
                 </a>
             </li>
             <li>
-                <a href="https://www.linkedin.com/in/samius-sazin/">
+                <a href="https://www.linkedin.com/in/Prottoy/">
                     <i class="fa-brands fa-linkedin"></i>
                 </a>
             </li>
             <li>
-                <a href="https://x.com/samius_sazin">
+                <a href="https://x.com/Prottoy">
                     <i class="fa-brands fa-square-x-twitter"></i>
                 </a>
             </li>
@@ -94,5 +94,5 @@
 
     <hr class="divider">
 
-    <p class="copyright">All right reserved by Samius Sazin. &copy 2025</p>
+    <p class="copyright">All right reserved by Prottoy. &copy 2025</p>
 </footer>
